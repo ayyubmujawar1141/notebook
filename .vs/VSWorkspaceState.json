@@ -1,0 +1,17 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Notebook.API",
+    "\\Notebook.API\\Controllers",
+    "\\Notebook.Application",
+    "\\Notebook.Application\\interfaces",
+    "\\Notebook.Application\\interfaces\\Repositories",
+    "\\Notebook.Domain",
+    "\\Notebook.Domain\\Entities",
+    "\\Notebook.Infrastructure",
+    "\\Notebook.Infrastructure\\Data",
+    "\\Notebook.Infrastructure\\Repositories"
+  ],
+  "SelectedNode": "\\Notebook.API",
+  "PreviewInSolutionExplorer": false
+}

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "XwUOpYBT668=",
+  "success": true,
+  "projectFilePath": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Domain\\Notebook.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ayyub\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.22\\microsoft.windowsdesktop.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\ayyub\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.22\\microsoft.netcore.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\ayyub\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.22\\microsoft.aspnetcore.app.ref.8.0.22.nupkg.sha512"
+  ],
+  "logs": []
+}

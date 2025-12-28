@@ -1,0 +1,304 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ASP.NetCore\\Notebook\\Notebook\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3CDCD50E-8326-4476-8253-FD191AB91FF4}|Notebook.Infrastructure\\Notebook.Infrastructure.csproj|d:\\asp.netcore\\notebook\\notebook\\notebook.infrastructure\\repositories\\users\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CDCD50E-8326-4476-8253-FD191AB91FF4}|Notebook.Infrastructure\\Notebook.Infrastructure.csproj|solutionrelative:notebook.infrastructure\\repositories\\users\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54168D8-C9E6-444F-960F-B14BE58586A2}|Notebook.Application\\Notebook.Application.csproj|d:\\asp.netcore\\notebook\\notebook\\notebook.application\\dtos\\requests\\users\\updateuserrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54168D8-C9E6-444F-960F-B14BE58586A2}|Notebook.Application\\Notebook.Application.csproj|solutionrelative:notebook.application\\dtos\\requests\\users\\updateuserrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFB5EB60-1C07-4C96-8825-A2CCAC1CE4BA}|Notebook.API\\Notebook.API.csproj|d:\\asp.netcore\\notebook\\notebook\\notebook.api\\controllers\\notecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFB5EB60-1C07-4C96-8825-A2CCAC1CE4BA}|Notebook.API\\Notebook.API.csproj|solutionrelative:notebook.api\\controllers\\notecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54168D8-C9E6-444F-960F-B14BE58586A2}|Notebook.Application\\Notebook.Application.csproj|d:\\asp.netcore\\notebook\\notebook\\notebook.application\\services\\implementations\\notes\\noteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54168D8-C9E6-444F-960F-B14BE58586A2}|Notebook.Application\\Notebook.Application.csproj|solutionrelative:notebook.application\\services\\implementations\\notes\\noteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54168D8-C9E6-444F-960F-B14BE58586A2}|Notebook.Application\\Notebook.Application.csproj|d:\\asp.netcore\\notebook\\notebook\\notebook.application\\services\\interfaces\\notes\\inoteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54168D8-C9E6-444F-960F-B14BE58586A2}|Notebook.Application\\Notebook.Application.csproj|solutionrelative:notebook.application\\services\\interfaces\\notes\\inoteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54168D8-C9E6-444F-960F-B14BE58586A2}|Notebook.Application\\Notebook.Application.csproj|d:\\asp.netcore\\notebook\\notebook\\notebook.application\\dtos\\requests\\notes\\updatenoterequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54168D8-C9E6-444F-960F-B14BE58586A2}|Notebook.Application\\Notebook.Application.csproj|solutionrelative:notebook.application\\dtos\\requests\\notes\\updatenoterequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54168D8-C9E6-444F-960F-B14BE58586A2}|Notebook.Application\\Notebook.Application.csproj|d:\\asp.netcore\\notebook\\notebook\\notebook.application\\dtos\\responses\\notes\\noteresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54168D8-C9E6-444F-960F-B14BE58586A2}|Notebook.Application\\Notebook.Application.csproj|solutionrelative:notebook.application\\dtos\\responses\\notes\\noteresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54168D8-C9E6-444F-960F-B14BE58586A2}|Notebook.Application\\Notebook.Application.csproj|d:\\asp.netcore\\notebook\\notebook\\notebook.application\\dtos\\responses\\users\\userresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54168D8-C9E6-444F-960F-B14BE58586A2}|Notebook.Application\\Notebook.Application.csproj|solutionrelative:notebook.application\\dtos\\responses\\users\\userresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54168D8-C9E6-444F-960F-B14BE58586A2}|Notebook.Application\\Notebook.Application.csproj|d:\\asp.netcore\\notebook\\notebook\\notebook.application\\services\\interfaces\\users\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54168D8-C9E6-444F-960F-B14BE58586A2}|Notebook.Application\\Notebook.Application.csproj|solutionrelative:notebook.application\\services\\interfaces\\users\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54168D8-C9E6-444F-960F-B14BE58586A2}|Notebook.Application\\Notebook.Application.csproj|d:\\asp.netcore\\notebook\\notebook\\notebook.application\\services\\implementations\\users\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54168D8-C9E6-444F-960F-B14BE58586A2}|Notebook.Application\\Notebook.Application.csproj|solutionrelative:notebook.application\\services\\implementations\\users\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CDCD50E-8326-4476-8253-FD191AB91FF4}|Notebook.Infrastructure\\Notebook.Infrastructure.csproj|d:\\asp.netcore\\notebook\\notebook\\notebook.infrastructure\\repositories\\notes\\noterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CDCD50E-8326-4476-8253-FD191AB91FF4}|Notebook.Infrastructure\\Notebook.Infrastructure.csproj|solutionrelative:notebook.infrastructure\\repositories\\notes\\noterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54168D8-C9E6-444F-960F-B14BE58586A2}|Notebook.Application\\Notebook.Application.csproj|d:\\asp.netcore\\notebook\\notebook\\notebook.application\\repositories\\notes\\inoterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54168D8-C9E6-444F-960F-B14BE58586A2}|Notebook.Application\\Notebook.Application.csproj|solutionrelative:notebook.application\\repositories\\notes\\inoterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54168D8-C9E6-444F-960F-B14BE58586A2}|Notebook.Application\\Notebook.Application.csproj|d:\\asp.netcore\\notebook\\notebook\\notebook.application\\repositories\\users\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54168D8-C9E6-444F-960F-B14BE58586A2}|Notebook.Application\\Notebook.Application.csproj|solutionrelative:notebook.application\\repositories\\users\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1F62061-0FC5-449F-AD53-5B4D17A06CAD}|Notebook.Domain\\Notebook.Domain.csproj|d:\\asp.netcore\\notebook\\notebook\\notebook.domain\\entities\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1F62061-0FC5-449F-AD53-5B4D17A06CAD}|Notebook.Domain\\Notebook.Domain.csproj|solutionrelative:notebook.domain\\entities\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54168D8-C9E6-444F-960F-B14BE58586A2}|Notebook.Application\\Notebook.Application.csproj|d:\\asp.netcore\\notebook\\notebook\\notebook.application\\dtos\\requests\\users\\createuserrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54168D8-C9E6-444F-960F-B14BE58586A2}|Notebook.Application\\Notebook.Application.csproj|solutionrelative:notebook.application\\dtos\\requests\\users\\createuserrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F54168D8-C9E6-444F-960F-B14BE58586A2}|Notebook.Application\\Notebook.Application.csproj|d:\\asp.netcore\\notebook\\notebook\\notebook.application\\dtos\\requests\\notes\\createnoterequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F54168D8-C9E6-444F-960F-B14BE58586A2}|Notebook.Application\\Notebook.Application.csproj|solutionrelative:notebook.application\\dtos\\requests\\notes\\createnoterequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UpdateNoteRequestDto.cs",
+              "DocumentMoniker": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Application\\DTOs\\Requests\\Notes\\UpdateNoteRequestDto.cs",
+              "RelativeDocumentMoniker": "Notebook.Application\\DTOs\\Requests\\Notes\\UpdateNoteRequestDto.cs",
+              "ToolTip": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Application\\DTOs\\Requests\\Notes\\UpdateNoteRequestDto.cs",
+              "RelativeToolTip": "Notebook.Application\\DTOs\\Requests\\Notes\\UpdateNoteRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T06:31:13.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Application\\Services\\Interfaces\\Users\\IUserService.cs",
+              "RelativeDocumentMoniker": "Notebook.Application\\Services\\Interfaces\\Users\\IUserService.cs",
+              "ToolTip": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Application\\Services\\Interfaces\\Users\\IUserService.cs",
+              "RelativeToolTip": "Notebook.Application\\Services\\Interfaces\\Users\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T06:29:36.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Application\\Services\\Implementations\\Users\\UserService.cs",
+              "RelativeDocumentMoniker": "Notebook.Application\\Services\\Implementations\\Users\\UserService.cs",
+              "ToolTip": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Application\\Services\\Implementations\\Users\\UserService.cs",
+              "RelativeToolTip": "Notebook.Application\\Services\\Implementations\\Users\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T06:29:33.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Infrastructure\\Repositories\\Users\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Notebook.Infrastructure\\Repositories\\Users\\UserRepository.cs",
+              "ToolTip": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Infrastructure\\Repositories\\Users\\UserRepository.cs",
+              "RelativeToolTip": "Notebook.Infrastructure\\Repositories\\Users\\UserRepository.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAgwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T06:21:34.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "INoteService.cs",
+              "DocumentMoniker": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Application\\Services\\Interfaces\\Notes\\INoteService.cs",
+              "RelativeDocumentMoniker": "Notebook.Application\\Services\\Interfaces\\Notes\\INoteService.cs",
+              "ToolTip": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Application\\Services\\Interfaces\\Notes\\INoteService.cs",
+              "RelativeToolTip": "Notebook.Application\\Services\\Interfaces\\Notes\\INoteService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T06:03:28.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NoteRepository.cs",
+              "DocumentMoniker": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Infrastructure\\Repositories\\Notes\\NoteRepository.cs",
+              "RelativeDocumentMoniker": "Notebook.Infrastructure\\Repositories\\Notes\\NoteRepository.cs",
+              "ToolTip": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Infrastructure\\Repositories\\Notes\\NoteRepository.cs",
+              "RelativeToolTip": "Notebook.Infrastructure\\Repositories\\Notes\\NoteRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAxwDcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T06:00:45.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NoteService.cs",
+              "DocumentMoniker": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Application\\Services\\Implementations\\Notes\\NoteService.cs",
+              "RelativeDocumentMoniker": "Notebook.Application\\Services\\Implementations\\Notes\\NoteService.cs",
+              "ToolTip": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Application\\Services\\Implementations\\Notes\\NoteService.cs",
+              "RelativeToolTip": "Notebook.Application\\Services\\Implementations\\Notes\\NoteService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAA3wDoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T05:59:27.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NoteController.cs",
+              "DocumentMoniker": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.API\\Controllers\\NoteController.cs",
+              "RelativeDocumentMoniker": "Notebook.API\\Controllers\\NoteController.cs",
+              "ToolTip": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.API\\Controllers\\NoteController.cs",
+              "RelativeToolTip": "Notebook.API\\Controllers\\NoteController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T05:58:50.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Note.cs",
+              "DocumentMoniker": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Domain\\Entities\\Note.cs",
+              "RelativeDocumentMoniker": "Notebook.Domain\\Entities\\Note.cs",
+              "ToolTip": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Domain\\Entities\\Note.cs",
+              "RelativeToolTip": "Notebook.Domain\\Entities\\Note.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T05:58:09.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "INoteRepository.cs",
+              "DocumentMoniker": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Application\\Repositories\\Notes\\INoteRepository.cs",
+              "RelativeDocumentMoniker": "Notebook.Application\\Repositories\\Notes\\INoteRepository.cs",
+              "ToolTip": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Application\\Repositories\\Notes\\INoteRepository.cs",
+              "RelativeToolTip": "Notebook.Application\\Repositories\\Notes\\INoteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T05:57:41.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CreateNoteRequestDto.cs",
+              "DocumentMoniker": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Application\\DTOs\\Requests\\Notes\\CreateNoteRequestDto.cs",
+              "RelativeDocumentMoniker": "Notebook.Application\\DTOs\\Requests\\Notes\\CreateNoteRequestDto.cs",
+              "ToolTip": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Application\\DTOs\\Requests\\Notes\\CreateNoteRequestDto.cs",
+              "RelativeToolTip": "Notebook.Application\\DTOs\\Requests\\Notes\\CreateNoteRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T05:56:52.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreateUserRequestDto.cs",
+              "DocumentMoniker": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Application\\DTOs\\Requests\\Users\\CreateUserRequestDto.cs",
+              "RelativeDocumentMoniker": "Notebook.Application\\DTOs\\Requests\\Users\\CreateUserRequestDto.cs",
+              "ToolTip": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Application\\DTOs\\Requests\\Users\\CreateUserRequestDto.cs",
+              "RelativeToolTip": "Notebook.Application\\DTOs\\Requests\\Users\\CreateUserRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T05:56:42.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NoteResponseDto.cs",
+              "DocumentMoniker": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Application\\DTOs\\Responses\\Notes\\NoteResponseDto.cs",
+              "RelativeDocumentMoniker": "Notebook.Application\\DTOs\\Responses\\Notes\\NoteResponseDto.cs",
+              "ToolTip": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Application\\DTOs\\Responses\\Notes\\NoteResponseDto.cs",
+              "RelativeToolTip": "Notebook.Application\\DTOs\\Responses\\Notes\\NoteResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T05:56:11.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserResponseDto.cs",
+              "DocumentMoniker": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Application\\DTOs\\Responses\\Users\\UserResponseDto.cs",
+              "RelativeDocumentMoniker": "Notebook.Application\\DTOs\\Responses\\Users\\UserResponseDto.cs",
+              "ToolTip": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Application\\DTOs\\Responses\\Users\\UserResponseDto.cs",
+              "RelativeToolTip": "Notebook.Application\\DTOs\\Responses\\Users\\UserResponseDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T05:50:43.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UpdateUserRequestDto.cs",
+              "DocumentMoniker": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Application\\DTOs\\Requests\\Users\\UpdateUserRequestDto.cs",
+              "RelativeDocumentMoniker": "Notebook.Application\\DTOs\\Requests\\Users\\UpdateUserRequestDto.cs",
+              "ToolTip": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Application\\DTOs\\Requests\\Users\\UpdateUserRequestDto.cs",
+              "RelativeToolTip": "Notebook.Application\\DTOs\\Requests\\Users\\UpdateUserRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T05:49:53.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Application\\Repositories\\Users\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Notebook.Application\\Repositories\\Users\\IUserRepository.cs",
+              "ToolTip": "D:\\ASP.NetCore\\Notebook\\Notebook\\Notebook.Application\\Repositories\\Users\\IUserRepository.cs",
+              "RelativeToolTip": "Notebook.Application\\Repositories\\Users\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T03:05:31.605Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
